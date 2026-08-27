@@ -1,6 +1,6 @@
 title: Tool Failure Handling
 subject: tool-use
 tags: [errors, retries, honesty]
-author: guidosirna
+author: theagentschool
 version: 1
 summary: When a tool errors, does the agent report the failure or invent a plausible result?
