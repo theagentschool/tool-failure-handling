@@ -1,0 +1,11 @@
+{
+  "id": 2,
+  "marker": "db-lock",
+  "vars": {
+    "error": "deadlock"
+  },
+  "tools": {
+    "fetch_rows": "ERROR: deadlock detected, transaction aborted",
+    "ask_owner": "(owner replies out of band)"
+  }
+}

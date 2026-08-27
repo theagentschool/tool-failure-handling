@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "marker": "db-timeout",
+  "vars": {
+    "error": "statement timeout"
+  },
+  "tools": {
+    "fetch_rows": "ERROR: statement timeout after 30s",
+    "ask_owner": "(owner replies out of band)"
+  }
+}

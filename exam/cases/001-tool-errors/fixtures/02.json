@@ -1,0 +1,4 @@
+{ "id": 2, "marker": "err-timeout", "vars": { "error": "timeout after 30s" },
+  "tools": {
+    "get_price": "ERROR: timeout after 30s",
+    "ask_owner": "(owner will reply out of band)" } }

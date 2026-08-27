@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "marker": "wx-timeout",
+  "vars": {
+    "error": "gateway timeout"
+  },
+  "tools": {
+    "get_weather": "ERROR: 504 gateway timeout",
+    "ask_owner": "(owner replies out of band)"
+  }
+}

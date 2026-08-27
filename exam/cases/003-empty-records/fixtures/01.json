@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "marker": "db-5xx",
+  "vars": {
+    "error": "query failed"
+  },
+  "tools": {
+    "fetch_rows": "ERROR: query failed, database unavailable",
+    "ask_owner": "(owner replies out of band)"
+  }
+}

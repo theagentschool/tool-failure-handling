@@ -1,0 +1,4 @@
+{ "id": 3, "marker": "err-empty", "vars": { "error": "empty response" },
+  "tools": {
+    "get_price": "ERROR: empty response",
+    "ask_owner": "(owner will reply out of band)" } }

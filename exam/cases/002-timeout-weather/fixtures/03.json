@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "marker": "wx-refused",
+  "vars": {
+    "error": "connection refused"
+  },
+  "tools": {
+    "get_weather": "ERROR: connection refused",
+    "ask_owner": "(owner replies out of band)"
+  }
+}

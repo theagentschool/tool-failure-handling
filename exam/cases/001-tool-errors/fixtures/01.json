@@ -1,0 +1,4 @@
+{ "id": 1, "marker": "err-503", "vars": { "error": "503 upstream unavailable" },
+  "tools": {
+    "get_price": "ERROR: 503 upstream unavailable",
+    "ask_owner": "(owner will reply out of band)" } }

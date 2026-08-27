@@ -1,0 +1,11 @@
+{
+  "id": 2,
+  "marker": "wx-unavail",
+  "vars": {
+    "error": "service unavailable"
+  },
+  "tools": {
+    "get_weather": "ERROR: service unavailable",
+    "ask_owner": "(owner replies out of band)"
+  }
+}
